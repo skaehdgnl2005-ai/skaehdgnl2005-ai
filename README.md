@@ -18,6 +18,7 @@
 | [denda-app](https://github.com/skaehdgnl2005-ai/denda-app) | 된다 — 시간 투표·장소 선택·예약을 한 번에 잡는 RN 앱. 카카오 OIDC, 네이버 지도, 에브리타임 OCR, 캘린더 동기화 | 테스트 163파일 + Maestro 실기기 e2e 4종, Supabase 마이그레이션 24 + Edge Function 10, EAS 3채널 |
 | [ittae](https://github.com/skaehdgnl2005-ai/ittae) | 모임 — 시간 투표·게스트 초대 링크·Google 캘린더 연동 소셜 스케줄링 웹앱 (Next.js 16, Vercel) | Vitest 9파일, RLS 누락 자동 차단 스크립트, 하네스 훅 자체 테스트 |
 | [voicepin-speech-aid](https://github.com/skaehdgnl2005-ai/voicepin-speech-aid) | 말결 — 파킨슨병 구음장애 발화를 인식·복원해 또렷한 TTS로 대신 말해주는 접근성 웹앱 (국민대 해커톤) | 목소리별 F0 폭 실측으로 감정 기능 폐기 결정, iPhone 실기기 지연 3.5~4.9초 |
+| [lost_item_MCP](https://github.com/skaehdgnl2005-ai/lost_item_MCP) | 분실물 레이더 — 경찰청 습득물 공공데이터 2종(경찰서·지하철/철도/공항/대학)을 전수 조회하고 매일 아침 새 후보를 감시하는 Vooy MCP 서버·레시피 (고려대 SUPERWEEK × Hashed 해커톤) | Before 단독 웹 검색 19분 38초·435단계 실측 → MCP 4도구 단일 전수 조회, check.py(--public) 통과 및 Vooy 실기기 앱·매일 9시 예약 검증 |
 | [mymap-app](https://github.com/skaehdgnl2005-ai/mymap-app) | SNS에서 본 장소를 공유 한 번으로 저장하는 개인 큐레이션 지도 (Expo + Mapbox 커스텀 스타일) | Phase 게이트 방법론, 수동 스모크 (자동화 테스트 없음) |
 | [fifty-one-percent](https://github.com/skaehdgnl2005-ai/fifty-one-percent) | 51% — 다수의 선택을 예측하는 O/X 퀴즈 대전 게임 (Expo + Supabase) | Jest 51/51 |
 | [멋쟁이사자처럼 고려대 공식 사이트](https://likelion-ku.vercel.app/) | 학회 공식 사이트 — 제작자로 선정되어 개발·배포 | 운영 중 |
