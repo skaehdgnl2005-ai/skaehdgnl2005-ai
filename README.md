@@ -21,11 +21,13 @@
 | [lost_item_MCP](https://github.com/skaehdgnl2005-ai/lost_item_MCP) | 분실물 레이더 — 경찰청 습득물 공공데이터 2종(경찰서·지하철/철도/공항/대학)을 전수 조회하고 매일 아침 새 후보를 감시하는 Vooy MCP 서버·레시피 (고려대 SUPERWEEK × Hashed 해커톤) | Before 단독 웹 검색 19분 38초·435단계 실측 → MCP 4도구 단일 전수 조회, check.py(--public) 통과 및 Vooy 실기기 앱·매일 9시 예약 검증 |
 | [mymap-app](https://github.com/skaehdgnl2005-ai/mymap-app) | SNS에서 본 장소를 공유 한 번으로 저장하는 개인 큐레이션 지도 (Expo + Mapbox 커스텀 스타일) | Phase 게이트 방법론, 수동 스모크 (자동화 테스트 없음) |
 | [fifty-one-percent](https://github.com/skaehdgnl2005-ai/fifty-one-percent) | 51% — 다수의 선택을 예측하는 O/X 퀴즈 대전 게임 (Expo + Supabase) | Jest 51/51 |
+| [framecut](https://github.com/skaehdgnl2005-ai/framecut) | FrameCut — 영상을 프레임 단위로 넘기며 이미지를 저장하고 구간을 자르는 로컬 데스크톱 앱 (Electron + React 19 + ffmpeg) | 타입체크 통과, 합성 영상 대조로 프레임 밀림 문제를 찾아 README에 공개 (자동화 테스트 없음) |
+| [africa-map-quiz](https://github.com/skaehdgnl2005-ai/africa-map-quiz) · [live](https://africa-quiz-app-2026.web.app) | 지도에서 아프리카 54개국을 맞히는 한/영 퀴즈 (React 19 + d3-geo, Firebase) | 국가·지도 데이터 교차 검증 54/54 (UI 테스트 없음) |
 | [멋쟁이사자처럼 고려대 공식 사이트](https://likelion-ku.vercel.app/) | 학회 공식 사이트 — 제작자로 선정되어 개발·배포 | 운영 중 |
 
 ## 2. 실사용자가 있는 도메인 도구 `domain-tools`
 
-현직 회계사의 업무를 옆에서 관찰해 도메인 지식을 코드와 프롬프트로 성문화한 도구들입니다. Claude 스킬 2종은 [claude-skills](https://github.com/skaehdgnl2005-ai/claude-skills) 저장소에 함께 있습니다.
+현직 회계사의 업무를 옆에서 관찰해 도메인 지식을 코드와 프롬프트로 성문화한 도구들입니다. 회계 Claude 스킬 2종은 [claude-skills](https://github.com/skaehdgnl2005-ai/claude-skills) 저장소에 함께 있습니다.
 
 | 저장소 | 무엇 | 검증 |
 |---|---|---|
@@ -47,6 +49,7 @@ LLM과 생성 모델의 출력을 "느낌"이 아니라 데이터로 고르고 �
 | [watercolor-character-poc](https://github.com/skaehdgnl2005-ai/ai-experiments/tree/main/watercolor-character-poc) | 얼굴 사진 → 그림책 수채화 캐릭터 변환 POC. 모델을 env 한 줄로 교체, 3단 얼굴 게이트 폴백 | 모델별 단가표 (자동화 테스트 없음) |
 | [ai-learning](https://github.com/skaehdgnl2005-ai/ai-learning) · [live](https://skaehdgnl2005-ai.github.io/ai-learning/) | AI 동작 원리를 눈으로 보는 무의존 JS 시각화 — micrograd 자동미분 재구현 | node --test 20개, GitHub Pages |
 | [micrograd-lecture-notes-ko](https://github.com/skaehdgnl2005-ai/ai-experiments/tree/main/micrograd-lecture-notes-ko) | Karpathy micrograd 강의 한국어 구조화 노트 + EARS 명세 | 위 시각화 도구의 출발점 |
+| [생성 AI 프롬프트 스킬 3종](https://github.com/skaehdgnl2005-ai/claude-skills#생성-ai-프롬프트-가이드) | Kling 3.0 Omni(영상) · Nano Banana 2(이미지) · Suno v6(음악) 프롬프트를 원래 의도를 지키며 다듬는 Claude 스킬 | 공식 문서 근거와 확인하지 못한 기능을 구분해 기록 (생성 성능은 미검증) |
 
 ## 4. AI 코딩 에이전트 운영 설계 `agent-harness`
 
