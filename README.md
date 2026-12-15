@@ -21,7 +21,7 @@
 | [lost_item_MCP](https://github.com/skaehdgnl2005-ai/lost_item_MCP) | 분실물 레이더 — 경찰청 습득물 공공데이터 2종(경찰서·지하철/철도/공항/대학)을 전수 조회하고 매일 아침 새 후보를 감시하는 Vooy MCP 서버·레시피 (고려대 SUPERWEEK × Hashed 해커톤) | Before 단독 웹 검색 19분 38초·435단계 실측 → MCP 4도구 단일 전수 조회, check.py(--public) 통과 및 Vooy 실기기 앱·매일 9시 예약 검증 |
 | [mymap-app](https://github.com/skaehdgnl2005-ai/mymap-app) | SNS에서 본 장소를 공유 한 번으로 저장하는 개인 큐레이션 지도 (Expo + Mapbox 커스텀 스타일) | Phase 게이트 방법론, 수동 스모크 (자동화 테스트 없음) |
 | [fifty-one-percent](https://github.com/skaehdgnl2005-ai/fifty-one-percent) | 51% — 다수의 선택을 예측하는 O/X 퀴즈 대전 게임 (Expo + Supabase) | Jest 51/51 |
-| [framecut](https://github.com/skaehdgnl2005-ai/framecut) | FrameCut — 영상을 프레임 단위로 넘기며 이미지를 저장하고 구간을 자르는 로컬 데스크톱 앱 (Electron + React 19 + ffmpeg) | 타입체크 통과, 합성 영상 대조로 프레임 밀림 문제를 찾아 README에 공개 (자동화 테스트 없음) |
+| [framecut](https://github.com/skaehdgnl2005-ai/framecut) | FrameCut — 영상을 프레임 단위로 넘기며 이미지를 저장하고 구간을 자르는 로컬 데스크톱 앱 (Electron + React 19 + ffmpeg) | 합성 영상 7종(23.976~240fps)의 전 프레임을 원본과 대조하는 테스트 7/7 — 이 대조로 1프레임 밀림 버그를 찾아 수정 |
 | [africa-map-quiz](https://github.com/skaehdgnl2005-ai/africa-map-quiz) · [live](https://africa-quiz-app-2026.web.app) | 지도에서 아프리카 54개국을 맞히는 한/영 퀴즈 (React 19 + d3-geo, Firebase) | 국가·지도 데이터 교차 검증 54/54 (UI 테스트 없음) |
 | [멋쟁이사자처럼 고려대 공식 사이트](https://likelion-ku.vercel.app/) | 학회 공식 사이트 — 제작자로 선정되어 개발·배포 | 운영 중 |
 
